@@ -50,7 +50,7 @@ We compare a **Spatial Random Forest Regressor** (`n_estimators=80`, `max_depth=
 ## 4. Repository Structure
 
 ```text
-├── IDS2026_HW10zip.ipynb                   # Main Jupyter Notebook containing data preparation, modeling, evaluation, and figures
+├── IDS2026_HW10.ipynb                   # Main Jupyter Notebook containing data preparation, modeling, evaluation, and figures
 ├── spatial_grid_test_year_predictions.csv  # Exported cell-level observed vs. predicted 12-month totals (Oct 2025 – Sep 2026)
 ├── poster.pdf                              # Final project poster (to be added before final submission)
 └── README.md                               # Project documentation and reproduction instructions
@@ -78,6 +78,6 @@ We compare a **Spatial Random Forest Regressor** (`n_estimators=80`, `max_depth=
 2. **Download the dataset:**
    Obtain the NYC 311 Service Requests CSV export (`311_Service_Requests_from_2020_to_Present_20261030.csv`, filtered by "created date" from 2020-01-01 to 2026-10-30 and "Problem (formerly Complaint Type)" == "Rodent" from [NYC Open Data](https://data.cityofnewyork.us/)) and place it in the root directory of the repository.
 3. **Execute the notebook:**
-   Open `IDS2026_HW10zip.ipynb` in Jupyter Notebook or JupyterLab and select **Kernel > Restart & Run All**.
+   Open `IDS2026_HW10.ipynb` in Jupyter Notebook or JupyterLab and select **Kernel > Restart & Run All**.
 4. **Outputs:**
    Running all cells reproduces all audit tables, model evaluation metrics, diagnostic plots, spatial maps, and regenerates `spatial_grid_test_year_predictions.csv`.
