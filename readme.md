@@ -52,7 +52,7 @@ We compare a **Spatial Random Forest Regressor** (`n_estimators=80`, `max_depth=
 ```text
 ├── IDS2026_HW10.ipynb                   # Main Jupyter Notebook containing data preparation, modeling, evaluation, and figures
 ├── spatial_grid_test_year_predictions.csv  # Exported cell-level observed vs. predicted 12-month totals (Oct 2025 – Sep 2026)
-├── poster.pdf                              # Final project poster (to be added before final submission)
+├── poster.pdf                              # Final project poster
 └── README.md                               # Project documentation and reproduction instructions
 ```
 
